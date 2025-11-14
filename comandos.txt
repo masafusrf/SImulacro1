@@ -28,3 +28,12 @@ To https://github.com/masafusrf/SImulacro1.git
 branch 'main' set up to track 'origin/main'.
 
 
+$ touch respuestas.txt
+
+mabel@mapsasdepipsas MINGW64 ~/Desktop/correccionSimulacroSistemas (main)
+$ git add .
+
+mabel@mapsasdepipsas MINGW64 ~/Desktop/correccionSimulacroSistemas (main)
+$ git commit -m "añado archivo respuestas"
+
+
