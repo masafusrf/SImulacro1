@@ -1,4 +1,6 @@
 1. mkdir examen
     mkdir examen/una examen/dos examen/tres
 
-2.touch nombre.txt
+2. touch una/nombre.txt
+
+3. cp ../una/nombre.txt ../tres
